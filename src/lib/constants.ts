@@ -11,7 +11,6 @@ export const CAROL_BIO = {
 export const SECTION_IDS = {
   hero: "hero",
   herStory: "her-story",
-  photos: "photos",
   music: "music",
   audioStories: "audio-stories",
   share: "share",
@@ -71,9 +70,8 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
 
 export const NAV_LINKS = [
   { label: "Her Story", href: `#${SECTION_IDS.herStory}` },
-  { label: "Photos", href: `#${SECTION_IDS.photos}` },
   { label: "Music", href: `#${SECTION_IDS.music}` },
   { label: "Audio", href: `#${SECTION_IDS.audioStories}` },
   { label: "Share", href: `#${SECTION_IDS.share}` },
-  { label: "Memories", href: `#${SECTION_IDS.memories}` },
+  { label: "Photos & Memories", href: `#${SECTION_IDS.memories}` },
 ];

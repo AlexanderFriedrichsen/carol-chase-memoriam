@@ -16,6 +16,7 @@ export async function GET() {
     .limit(50);
 
   if (error) {
+    console.error("Supabase fetch error:", error);
     return NextResponse.json(
       { error: "Unable to load memories. Please try again later." },
       { status: 500 }
@@ -113,6 +114,7 @@ export async function POST(request: NextRequest) {
       });
 
     if (uploadError) {
+      console.error("Supabase upload error:", uploadError);
       return NextResponse.json(
         { error: `Failed to upload "${photo.name}". Please try again.` },
         { status: 500 }
@@ -134,6 +136,7 @@ export async function POST(request: NextRequest) {
     .single();
 
   if (error) {
+    console.error("Supabase insert error:", error);
     return NextResponse.json(
       { error: "Failed to save memory. Please try again." },
       { status: 500 }

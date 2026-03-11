@@ -4,7 +4,7 @@ import { useState } from "react";
 import Hero from "@/components/sections/Hero";
 import StickyNav from "@/components/nav/StickyNav";
 import HerStory from "@/components/sections/HerStory";
-import PhotoGallery from "@/components/sections/PhotoGallery";
+
 import Music from "@/components/sections/Music";
 import AudioStories from "@/components/sections/AudioStories";
 import ShareMemory from "@/components/sections/ShareMemory";
@@ -23,7 +23,6 @@ export default function Home() {
       <Hero />
       <StickyNav />
       <HerStory />
-      <PhotoGallery />
       <Music />
       <AudioStories />
       <ShareMemory onMemorySubmitted={handleMemorySubmitted} />

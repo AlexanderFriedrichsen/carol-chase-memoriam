@@ -3,7 +3,6 @@ import { createClient } from "@supabase/supabase-js";
 export function createServerSupabaseClient() {
   return createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    { db: { schema: "carol_chase_memoriam" } }
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
   );
 }

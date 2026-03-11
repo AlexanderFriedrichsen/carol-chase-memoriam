@@ -47,10 +47,10 @@ export default function MemoriesWall({ refreshKey }: MemoriesWallProps) {
     <SectionWrapper id={SECTION_IDS.memories}>
       <ScrollFadeIn>
         <h2 className="font-serif text-3xl md:text-5xl text-brown text-center mb-4">
-          Shared Memories
+          Photos &amp; Memories
         </h2>
         <p className="text-center text-brown-light mb-12 max-w-2xl mx-auto text-lg">
-          Stories and memories from the people Carol touched.
+          Photos and stories from the people Carol touched.
         </p>
       </ScrollFadeIn>
 
