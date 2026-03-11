@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold-light: #F5E6CC;
+  --color-gold: #D4A574;
+  --color-gold-dark: #B8864E;
+  --color-sage: #87A878;
+  --color-sage-light: #A8C49A;
+  --color-warm-white: #FAF8F5;
+  --color-cream: #FFF9F0;
+  --color-rose: #C4878E;
+  --color-rose-light: #D4A0A6;
+  --color-brown: #3D2B1F;
+  --color-brown-light: #5C4333;
+  --font-serif: Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-warm-white);
+  color: var(--color-brown);
+  font-family: var(--font-sans);
+}
+
+/* Scroll fade-in animation */
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
