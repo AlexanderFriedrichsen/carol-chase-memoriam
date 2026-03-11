@@ -3,8 +3,7 @@ import SectionWrapper from "@/components/ui/SectionWrapper";
 import ScrollFadeIn from "@/components/ui/ScrollFadeIn";
 
 export default function Music() {
-  // Replace with real Spotify playlist ID when available
-  const SPOTIFY_PLAYLIST_ID = null;
+  const SPOTIFY_PLAYLIST_ID = "54gni50qkazNMaQW7G7ydE";
 
   return (
     <SectionWrapper id={SECTION_IDS.music} className="bg-cream">

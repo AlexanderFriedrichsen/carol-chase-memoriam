@@ -29,3 +29,26 @@
   - Storage bucket: carol-chase-memoriam-photos (existing)
   - photo_urls stored as JSONB array (supports multiple photos per memory)
   - Publishable key (sb_publishable_) is the new Supabase anon key format
+
+## Session 2026-03-10 (continued)
+- **Status**: in-progress
+- **Completed**:
+  - Added Spotify playlist embed (ID: 54gni50qkazNMaQW7G7ydE)
+  - User ran memories table SQL in Supabase
+  - Diagnosed upload failure: storage RLS blocks anonymous inserts
+  - Provided SQL policies for anonymous INSERT/SELECT on storage bucket
+  - User needs to run the storage RLS policies
+- **Next**:
+  1. Verify photo upload works after RLS policies are applied
+  2. Add real photos to the gallery
+  3. Deploy to Vercel
+  4. Record and add audio interviews
+- **Blockers**: Storage RLS policies need to be applied (user running SQL)
+- **Decisions**:
+  - Tailwind v4 (came with Next.js 16) — uses @theme inline in CSS, not tailwind.config.ts
+  - System fonts (Georgia serif, system sans) — no Google Fonts for performance
+  - CSS + IntersectionObserver for animations instead of framer-motion
+  - Supabase custom schema: carol_chase_memoriam (not public)
+  - Storage bucket: carol-chase-memoriam-photos (existing)
+  - photo_urls stored as JSONB array (supports multiple photos per memory)
+  - Publishable key (sb_publishable_) is the new Supabase anon key format
