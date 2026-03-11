@@ -63,14 +63,12 @@ export default function MemoriesWall({ refreshKey }: MemoriesWallProps) {
 
       {error && (
         <div className="text-center py-12">
-          <p className="text-brown-light">
-            Memories are temporarily unavailable.{" "}
-            <button
-              onClick={fetchMemories}
-              className="text-gold-dark hover:underline font-medium"
-            >
-              Try again
-            </button>
+          <p className="text-brown-light text-lg">
+            Be the first to{" "}
+            <a href="#share" className="text-gold-dark hover:underline font-medium">
+              share a memory
+            </a>{" "}
+            of Carol.
           </p>
         </div>
       )}

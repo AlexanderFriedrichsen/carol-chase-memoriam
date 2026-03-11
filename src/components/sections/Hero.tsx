@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CAROL_BIO, SECTION_IDS } from "@/lib/constants";
 
 export default function Hero() {
@@ -13,6 +14,18 @@ export default function Hero() {
         <p className="mb-4 text-sm font-medium uppercase tracking-[0.25em] text-brown-light/70">
           A Celebration of Life
         </p>
+
+        <div className="mx-auto mb-6 h-48 w-48 md:h-64 md:w-64 overflow-hidden rounded-full border-4 border-white/60 shadow-lg">
+          <Image
+            src="/carol-hero.jpeg"
+            alt="Carol Chase"
+            width={256}
+            height={256}
+            className="h-full w-full object-cover"
+            priority
+          />
+        </div>
+
         <h1 className="font-serif text-5xl leading-tight md:text-7xl md:leading-tight text-brown">
           {CAROL_BIO.displayName}
         </h1>
